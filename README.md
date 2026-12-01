@@ -34,7 +34,7 @@ My work focuses on designing scalable backend services, building reliable distri
 ## Professional highlights
 
 ### Gemini — Senior Software Engineer
-*September 2023 – June 2026*
+*September 2023 – Sep 2026*
 
 - Built Python and Java microservices supporting trading, staking, and custody on a digital-asset platform that reported $38.6B in trading volume in 2024.
 - Developed REST and GraphQL APIs and strengthened ledger reconciliation, transaction processing, and financial data integrity.
